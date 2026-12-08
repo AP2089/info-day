@@ -1,0 +1,20 @@
+node_modules
+dist
+.output
+.nuxt
+.nitro
+.cache
+.data
+coverage
+*.log
+.DS_Store
+
+# Только npm workspaces; артефакты других менеджеров не коммитим
+pnpm-lock.yaml
+pnpm-workspace.yaml
+yarn.lock
+bun.lock
+bun.lockb
+
+.env
+.env.*
